@@ -204,12 +204,12 @@ class Page:
 # STORIES.md, where each story carries its source and its Sunday peg.
 # ---------------------------------------------------------------------
 TICKER_ITEMS = [
-    "PLATEAU TOLL RISES TO 80",
-    "HAMAS CHIEF KILLED IN GAZA CITY",
     "IRAN CLAIMS FIVE TANKERS ABLAZE",
+    "EISENKOT'S MANDATE ENDS AT MIDNIGHT",
+    "HAMAS CHIEF KILLED IN GAZA CITY",
+    "VERSTAPPEN WINS THE ABU DHABI FINALE",
     "BARROW LEADS GAMBIA COUNT 39.8%",
     "103,000 TENTS FLOODED IN GAZA",
-    "BITCOIN $43,858",
 ]
 
 TIMELINE = [
@@ -217,23 +217,35 @@ TIMELINE = [
     ("00:49", "Georgia take the SEC title"),
     ("03:00", "Gambia count: Barrow ahead"),
     ("07:54", "Israel confirms chief's death"),
-    ("13:00", "F1 finale, Abu Dhabi"),
+    ("14:28", "Verstappen wins the finale"),
     ("21:59", "Eisenkot mandate ends"),
 ]
 
 BIG_CARDS = [
     {
-        "place": "NIGERIA · PLATEAU STATE",
-        "status": "REPORTED",
-        "head": "Village-attack toll rises to 80",
+        "place": "STRAIT OF HORMUZ",
+        "status": "CLAIM",
+        "head": "Iran says five tankers ablaze",
         "body": (
-            "Attacks on Barkin Ladi villages ran Thursday to Saturday. "
-            "On Sunday the toll rose again: 52 bodies in Gindi Akwati, "
-            "28 in Gashish. Over 1,000 homes, churches and barns were "
-            "burned; thousands have been displaced."
+            "The IRGC said five tankers on unauthorised routes were "
+            "struck by explosions and intense fires. AP could not "
+            "verify the claim. UKMTO logged three vessels struck; an "
+            "Indian-flagged tanker was hit off Fujairah, crew safe."
         ),
-        "chips": [("80", "DEAD — SUNDAY COUNT"), ("1,000+", "HOUSES BURNED")],
-        "scene": "nigeria",
+        "chips": [("5", "TANKERS — IRGC CLAIM"), ("3", "VESSELS LOGGED — UKMTO")],
+        "scene": "hormuz",
+    },
+    {
+        "place": "ISRAEL · JERUSALEM",
+        "status": "REPORTED",
+        "head": "Eisenkot's mandate ends at midnight",
+        "body": (
+            "Six MKs defected to Yashar, levelling the Knesset at 27 "
+            "seats each; 61 of 120 are needed to govern. He tells "
+            "President Herzog tonight whether he has a government."
+        ),
+        "chips": [("27–27", "SEATS — YASHAR = LIKUD"), ("61", "OF 120 TO GOVERN")],
+        "scene": "israel",
     },
     {
         "place": "GAZA CITY",
@@ -248,29 +260,16 @@ BIG_CARDS = [
         "chips": [("4", "DEAD · 9 HURT — SHIFA"), ("6", "DEAD IN ALL, 2 CHILDREN")],
         "scene": "gaza",
     },
-    {
-        "place": "STRAIT OF HORMUZ",
-        "status": "CLAIM",
-        "head": "Iran says five tankers ablaze",
-        "body": (
-            "The IRGC said five tankers on unauthorised routes were "
-            "struck by explosions and intense fires. AP could not "
-            "verify the claim. UKMTO logged three vessels struck; an "
-            "Indian-flagged tanker was hit off Fujairah, crew safe."
-        ),
-        "chips": [("5", "TANKERS — IRGC CLAIM"), ("3", "VESSELS LOGGED — UKMTO")],
-        "scene": "hormuz",
-    },
 ]
 
 
 SMALL_CARDS = [
     {
-        "place": "ISRAEL",
-        "status": "REPORTED",
-        "head": "Eisenkot's mandate ends at midnight",
-        "strip": "YASHAR 27 = LIKUD 27 · 61 OF 120 NEEDED",
-        "scene": "israel",
+        "place": "AZORES",
+        "status": "CONFIRMED",
+        "head": "Counting the cost of flood night",
+        "strip": "DAMAGE ABOVE €2M · 252 OPERATIVES OUT",
+        "scene": "azores",
     },
     {
         "place": "THE GAMBIA",
@@ -280,18 +279,25 @@ SMALL_CARDS = [
         "scene": "gambia",
     },
     {
-        "place": "AZORES",
-        "status": "CONFIRMED",
-        "head": "Counting the cost of flood night",
-        "strip": "DAMAGE ABOVE €2M · 252 OPERATIVES OUT",
-        "scene": "azores",
+        "place": "WALL STREET",
+        "status": "OFFICIAL",
+        "head": "Trading goes to 23 hours a day",
+        "strip": "FROM 21:00 ET TONIGHT · FIVE DAYS A WEEK",
+        "scene": "wallst",
     },
     {
         "place": "FORMULA 1",
-        "status": "TODAY",
-        "head": "Hadjar on pole for the finale",
-        "strip": "POLE 1:23.956 · START 13:00 UTC · 58 LAPS",
+        "status": "CONFIRMED",
+        "head": "Verstappen wins the Abu Dhabi finale",
+        "strip": "PIASTRI PASSED ON LAP 57 · WON BY 1.672S · HADJAR 8TH",
         "scene": "f1",
+    },
+    {
+        "place": "GENEVA · CHESS",
+        "status": "TODAY",
+        "head": "Sindarov leads Gukesh 5½–3½",
+        "strip": "GAME 10 TODAY · GUKESH MUST WIN WITH WHITE",
+        "scene": "chess",
     },
     {
         "place": "RUSSIA · TVER",
@@ -308,11 +314,18 @@ SMALL_CARDS = [
         "scene": "china",
     },
     {
-        "place": "WALL STREET",
+        "place": "AUSTRALIA",
         "status": "OFFICIAL",
-        "head": "Trading goes to 23 hours a day",
-        "strip": "FROM 21:00 ET TONIGHT · FIVE DAYS A WEEK",
-        "scene": "wallst",
+        "head": "Heat above 40° again in the outback",
+        "strip": "BIRDSVILLE 45.1°C SAT · FIRE DANGER EXTREME",
+        "scene": "australia",
+    },
+    {
+        "place": "INDIA",
+        "status": "REPORTED",
+        "head": "States queue to ratify quota bill",
+        "strip": "7 STATES CALL SESSIONS FROM MONDAY · NEEDS 14 OF 28",
+        "scene": "india",
     },
     {
         "place": "GAZA",
@@ -321,39 +334,25 @@ SMALL_CARDS = [
         "strip": "103,000 TENTS · 570 MENINGITIS CASES",
         "scene": "tents",
     },
-    {
-        "place": "INDIA",
-        "status": "REPORTED",
-        "head": "States queue to ratify quota bill",
-        "strip": "NEEDS 14 OF 28 · SESSIONS FROM MONDAY",
-        "scene": "india",
-    },
-    {
-        "place": "AUSTRALIA",
-        "status": "OFFICIAL",
-        "head": "Heat above 40° again in the outback",
-        "strip": "BIRDSVILLE 45.1°C SAT · FIRE DANGER EXTREME",
-        "scene": "australia",
-    },
 ]
 
 # Numbered map pins: (longitude, latitude, card number, badge dx, dy).
 # Two Gaza-area badges are nudged off their true point with a leader
 # line, the only displacement allowed, so no badge hides another.
 PINS_DRAW = [
-    (9.5, 9.3, 1, 0, 0),
-    (34.3, 31.4, 2, 0, 0),
-    (56.4, 26.6, 3, 0, 0),
-    (35.2, 31.8, 4, -17, -13),
+    (56.4, 26.6, 1, 14, -10),
+    (35.2, 31.8, 2, -13, -11),
+    (34.3, 31.4, 3, -5, 13),
+    (-25.7, 37.8, 4, 0, 0),
     (-16.6, 13.4, 5, 0, 0),
-    (-25.7, 37.8, 6, 0, 0),
-    (54.6, 24.5, 7, 0, 0),
-    (35.9, 56.9, 8, 0, 0),
-    (116.4, 39.9, 9, 0, 0),
-    (-74.0, 40.7, 10, 0, 0),
-    (34.1, 31.1, 11, 17, 11),
+    (-74.0, 40.7, 6, 0, 0),
+    (54.6, 24.5, 7, -8, 15),
+    (6.14, 46.2, 8, 0, 0),
+    (35.9, 56.9, 9, 0, 0),
+    (116.4, 39.9, 10, 0, 0),
+    (139.4, -25.9, 11, 0, 0),
     (77.2, 28.6, 12, 0, 0),
-    (139.4, -25.9, 13, 0, 0),
+    (34.1, 31.1, 13, 13, 12),
 ]
 
 # Coarse land grid for the dotted map: for each latitude row, the
@@ -399,48 +398,47 @@ LAND = {
 
 
 NUMBERS = [
-    ("80", "PLATEAU TOLL, COUNTED SUNDAY"),
-    ("6", "DEAD IN THE GAZA STRIKE — MEDICS"),
     ("5", "TANKERS IRAN CLAIMS ABLAZE"),
     ("27–27", "YASHAR AND LIKUD, LEVEL"),
-    ("39.8%", "BARROW'S SHARE OF THE COUNT"),
     ("103,000", "TENTS HIT BY THE STORMS"),
+    ("$58.3bn", "MUNITIONS GAP AT THE PENTAGON"),
+    ("23", "HOURS A DAY ON WALL STREET"),
+    ("61", "OF 120 NEEDED TO GOVERN"),
 ]
-NUMREF = [1, 2, 3, 4, 5, 11]
+NUMREF = [1, 2, 13, 0, 6, 2]
 
 STILL_TITLE = "STILL TO COME ON SUNDAY"
 STILL_ROWS = [
-    ("13:00 UTC", "F1 finale, Abu Dhabi — 58 laps, Hadjar on pole"),
-    ("13:00 UTC", "Snooker: UK final in York, Trump v Wu Yize"),
     ("16:30 GMT", "Tottenham v Arsenal, the north London derby"),
+    ("TONIGHT", "Snooker: UK final in York, Trump v Wu Yize"),
     ("TONIGHT", "Gambia: the IEC declares the winner"),
     ("21:00 ET", "Wall Street opens its first 23-hour week"),
 ]
 
 ALSO_LEGEND = "the day in brief — from the wires, all dated Sunday"
 ALSO = [
-    ("CHESS", "Sindarov leads Gukesh 5½–3½; Game 10 today, Gukesh must win."),
-    ("GEORGIA 34–17 TEXAS", "A third straight SEC title; ended 00:49 UTC."),
-    ("DOHA FORUM", "Closes today; Araghchi urges a 'new collective security'."),
-    ("LEBANON", "Hezbollah supporters protest in Beirut over the weapons case."),
+    ("NIGERIA", "Plateau toll rises to 80 on Sunday: 52 bodies in Gindi Akwati, 28 in Gashish."),
+    ("VATICAN", "Pope Leo at the Angelus: no reason can justify violence against civilians in Ukraine."),
     ("LADAKH", "First hill-council count: Congress leads, 33 of 58 declared."),
     ("CYPRUS", "227,642 vote in the first joint parliamentary and local poll."),
-    ("US SOUTH", "A rare Level 3 severe-storm risk is posted for today."),
     ("RIYADH", "Coalition destroys three Houthi drones over the capital."),
-    ("SOUTH CHINA SEA", "US rebukes China over Saturday's water-cannon clash."),
-    ("SUDAN", "Army vows to respect UN and aid sites after the Nyala strike."),
+    ("CIA", "Iran's oil income hits zero by year-end, Ratcliffe says — a first in 47 years."),
+    ("TEHRAN", "Women may be licensed to ride motorcycles; first licences due 22 December."),
     ("JAPAN", "M4.6 quake off the Amami islands, 05:28 JST."),
-    ("ETHIOPIA", "Parliament ratifies the Article 39 secession-clause reform."),
-    ("INDIA–CANADA", "Modi to visit Ottawa; a trade deal is 'close'."),
+    ("INDONESIA", "A deep M5.6 quake under the Java Sea, NNE of Bangkalan; no tsunami threat."),
     ("SPACE", "SpaceX to fly the first 32 new OneWeb satellites."),
     ("PENTAGON", "The munitions gap is priced at $58.3bn."),
-    ("UN", "Arms forum urges human control of AI weapons."),
+    ("UN", "Arms forum urges human control of AI weapons; 0 of 9 nuclear powers there."),
+    ("SOUTH CHINA SEA", "US rebukes China over Saturday's water-cannon clash."),
+    ("US SOUTH", "A rare Level 3 severe-storm risk is posted for today."),
+    ("INDIA–CANADA", "Modi to visit Ottawa; a trade deal is 'close'."),
     ("SNOOKER", "UK final in York: Trump v Wu Yize, from 13:00 UTC."),
     ("FOOTBALL", "Tottenham host Arsenal in the derby, 16:30 GMT."),
     ("UKRAINE", "IAEA truce lets crews repair the 330 kV Zaporizhzhia line."),
     ("DR CONGO", "Families flee fighting near Uvira."),
     ("FINLAND", "The 109th Independence Day, marked today."),
-    ("KYIV", "Armed Forces Day is marked across Ukraine."),
+    ("SPAIN", "Constitution Day: the Cortes opens its doors in Madrid."),
+    ("NBA", "Celtics beat the Pistons 117–103 in Detroit; Tatum scores 27."),
     ("BITCOIN", "$43,858 at 09:07 UTC, down 26% in a week."),
 ]
 
@@ -513,7 +511,7 @@ def sc_hormuz(pg, x, y, w, h):
 
 def sc_israel(pg, x, y, w, h):
     pg.rect(x, y, w, h, fill=SKY)
-    bx, bw = x + w * 0.16, w * 0.68
+    bx, bw = x + w * 0.03, w * 0.42
     by = y + h * 0.30
     pg.rect(bx, by, bw, h * 0.52, fill=PAPER)
     pg.rect(bx - 4, by - 5, bw + 8, 6, fill=NAVY)
@@ -521,10 +519,19 @@ def sc_israel(pg, x, y, w, h):
         cx = bx + bw * (0.10 + i * 0.19)
         pg.rect(cx, by + 7, 4.6, h * 0.38, fill=NAVY)
     pg.rect(bx - 6, by + h * 0.52, bw + 12, 4, fill=NAVY)
-    px = x + w * 0.50
+    px = x + w * 0.24
     pg.line([(px, by - 5), (px, by - h * 0.22)], fill=DARK, lw=1.4)
     pg.poly([(px, by - h * 0.22), (px + 11, by - h * 0.17),
              (px, by - h * 0.12)], fill=SEA)
+    rx, rw = x + w * 0.52, w * 0.45
+    base_y = y + h * 0.82
+    bar_len = rw * 27.0 / 120.0
+    pg.rect(rx, y + h * 0.28, bar_len, h * 0.16, fill=NAVY)
+    pg.rect(rx, y + h * 0.52, bar_len, h * 0.16, fill=RED)
+    pg.hline(rx, base_y, rw, fill=DARK, lw=1.2)
+    tick_x = rx + rw * 61.0 / 120.0
+    pg.line([(tick_x, base_y - h * 0.12),
+             (tick_x, base_y + h * 0.08)], fill=DARK, lw=1.4)
 
 
 def sc_gambia(pg, x, y, w, h):
@@ -684,6 +691,34 @@ def sc_australia(pg, x, y, w, h):
     pg.ell(tx + w * 0.0225, y + h * 0.70, w * 0.024, w * 0.024, fill=RED)
 
 
+def sc_chess(pg, x, y, w, h):
+    pg.rect(x, y, w, h, fill=SAND)
+    band_h = h * 0.28
+    band_y = y + h - band_h
+    sq = band_h
+    n = int(w / sq) + 1
+    for i in range(n):
+        col = NAVY if i % 2 == 0 else PAPER
+        sx = x + i * sq
+        pg.rect(sx, band_y, min(sq, x + w - sx), band_h, fill=col)
+    gy = band_y
+    kx = x + w * 0.30
+    pg.poly([(kx - 5, gy), (kx - 3, gy - h * 0.42),
+             (kx + 3, gy - h * 0.42), (kx + 5, gy)], fill=NAVY)
+    pg.rect(kx - 1.2, gy - h * 0.66, 2.4, h * 0.24, fill=NAVY)
+    pg.rect(kx - 3.2, gy - h * 0.60, 6.4, 2.2, fill=NAVY)
+    nx = x + w * 0.52
+    pg.poly([(nx - 5, gy), (nx - 5, gy - h * 0.30),
+             (nx - 1, gy - h * 0.58), (nx + 4, gy - h * 0.52),
+             (nx + 2, gy - h * 0.34), (nx + 5, gy - h * 0.28),
+             (nx + 5, gy)], fill=NAVY)
+    pg.ell(nx - 2, gy - h * 0.52, 1.4, 1.4, fill=SAND)
+    wx = x + w * 0.72
+    pg.ell(wx, gy - h * 0.52, 3.2, 3.2, fill=NAVY)
+    pg.poly([(wx - 4.5, gy), (wx - 2, gy - h * 0.38),
+             (wx + 2, gy - h * 0.38), (wx + 4.5, gy)], fill=NAVY)
+
+
 SCENES = {
     "nigeria": sc_nigeria,
     "gaza": sc_gaza,
@@ -698,6 +733,7 @@ SCENES = {
     "tents": sc_tents,
     "india": sc_india,
     "australia": sc_australia,
+    "chess": sc_chess,
 }
 
 
@@ -888,7 +924,8 @@ def numbers_block(pg, x, y, w, h):
         for ln in pg.wrap(lab, lf, cellw - fw - 12)[:2]:
             pg.txt(cx + fw + 6, ly, ln, lf, fill=SOFT)
             ly += 9.5
-        pg.txt(cx + fw + 6, y + 24, "CARD %d" % ref, rf, fill=RULE)
+        if ref:
+            pg.txt(cx + fw + 6, y + 24, "CARD %d" % ref, rf, fill=RULE)
 
 
 def still_block(pg, x, y, w, h):
@@ -1047,41 +1084,38 @@ del _r, _lat, _key
 
 # (slug, chip, tag, head, summ, why, src, status)
 BIG = [
-    ("nigeria", "NIGERIA · PLATEAU STATE", "VILLAGE ATTACKS · THU–SAT",
-     "Village-attack toll rises to 80",
-     "52 bodies in Gindi Akwati, 28 in Gashish; over 1,000 homes, "
-     "churches and barns burned.",
-     "Thousands have been displaced.", "Sunday toll reports",
-     "REPORTED"),
-    ("gaza", "GAZA CITY", "OVERNIGHT STRIKE · AL-QUDS TOWER",
-     "Israel kills Hamas's military chief",
-     "Nafez Sbeih killed in an overnight flat strike; Hamas "
-     "confirmed his death.",
-     "The strike landed inside a ceasefire.", "Shifa / wires",
-     "CONFIRMED"),
     ("hormuz", "STRAIT OF HORMUZ", "IRGC CLAIM · UKMTO LOG",
      "Iran says five tankers ablaze",
-     "IRGC says five tankers struck; UKMTO logged three vessels "
-     "hit, crew safe.",
+     "IRGC says five tankers struck; UKMTO logged three vessels hit, crew safe.",
      "AP could not verify the claim.", "IRGC / UKMTO", "CLAIM"),
+    ("eisenkot", "ISRAEL · JERUSALEM", "MANDATE ENDS AT MIDNIGHT",
+     "Eisenkot's mandate ends at midnight",
+     "Six MKs defected to Yashar, levelling the seats at 27 each; 61 of 120 are needed to govern.",
+     "The Knesset is deadlocked at 27–27.", "Sunday reports", "REPORTED"),
+    ("gaza", "GAZA CITY", "OVERNIGHT STRIKE · AL-QUDS TOWER",
+     "Israel kills Hamas's military chief",
+     "Nafez Sbeih killed in an overnight flat strike; Hamas confirmed his death.",
+     "The strike landed inside a ceasefire.", "Shifa / wires", "CONFIRMED"),
 ]
 
 # (slug, tag, head, summ, banner, src, status)
 SMALL = [
-    ("eisenkot", "ISRAEL", "Eisenkot's mandate ends at midnight",
-     "Yashar and Likud level at 27 seats each; 61 of 120 needed "
-     "to govern.", "MANDATE ENDS AT MIDNIGHT", "Sunday reports",
-     "REPORTED"),
-    ("gambia", "THE GAMBIA", "Barrow leads the marble count",
-     "Barrow 39.8% to Darboe's 34.3% with 72.53% of the count "
-     "declared.", "COUNTING UNDER WAY", "IEC count", "COUNTING"),
     ("azores", "AZORES", "Counting the cost of flood night",
      "Damage above €2m; 252 operatives out, 13 hurt in the "
      "incidents.", "FLOOD NIGHT COST", "Regional reports",
      "CONFIRMED"),
-    ("f1", "FORMULA 1", "Hadjar on pole for the finale",
-     "Pole lap 1:23.956; the finale starts 13:00 UTC over 58 laps.",
-     "FINALE STARTS 13:00 UTC", "F1", "TODAY"),
+    ("gambia", "THE GAMBIA", "Barrow leads the marble count",
+     "Barrow 39.8% to Darboe's 34.3% with 72.53% of the count "
+     "declared.", "COUNTING UNDER WAY", "IEC count", "COUNTING"),
+    ("wall-street", "WALL STREET", "Trading goes to 23 hours a day",
+     "Overnight trading from 21:00 ET tonight, five days a week.",
+     "23-HOUR TRADING", "Exchange notice", "OFFICIAL"),
+    ("f1", "FORMULA 1", "Verstappen wins the Abu Dhabi finale",
+     "Piastri passed on lap 57; won by 1.7s. Antonelli third, Hadjar eighth.",
+     "VERSTAPPEN WINS AT THE LAST", "Formula 1", "CONFIRMED"),
+    ("chess", "GENEVA · CHESS", "Sindarov leads Gukesh 5½–3½",
+     "Game 10 is played today in Geneva; Gukesh, with White, must win.",
+     "GAME 10 TODAY", "FIDE", "TODAY"),
     ("tver", "RUSSIA · TVER", "Ukraine hits missile-fuel plant",
      "More than ten explosions; the third attack on the plant "
      "this year.", "BLASTS REPORTED", "Wire reports", "REPORTED"),
@@ -1090,18 +1124,15 @@ SMALL = [
      "Admiral Paparo spoke out Sunday on China's late-October "
      "space test.", "TEST WAS LATE OCTOBER", "US remarks",
      "OFFICIAL"),
-    ("wall-street", "WALL STREET", "Trading goes to 23 hours a day",
-     "Overnight trading from 21:00 ET tonight, five days a week.",
-     "23-HOUR TRADING", "Exchange notice", "OFFICIAL"),
-    ("gaza-tents", "GAZA", "Storms flood the tent camps",
-     "103,000 tents flooded; 570 meningitis cases reported by WHO.",
-     "TENT CAMPS FLOODED", "WHO / wires", "REPORTED"),
-    ("india-quota", "INDIA", "States queue to ratify quota bill",
-     "Needs 14 of 28 states; assembly sessions open from Monday.",
-     "RATIFICATION QUEUE", "Wire reports", "REPORTED"),
     ("australia", "AUSTRALIA", "Heat above 40° again in the outback",
      "Birdsville hit 45.1°C on Saturday; fire danger rated extreme.",
      "EXTREME FIRE DANGER", "BoM", "OFFICIAL"),
+    ("india-quota", "INDIA", "States queue to ratify quota bill",
+     "Seven states call sessions from Monday; 14 of 28 must ratify.",
+     "RATIFICATION QUEUE", "Wire reports", "REPORTED"),
+    ("gaza-tents", "GAZA", "Storms flood the tent camps",
+     "103,000 tents flooded; 570 meningitis cases reported by WHO.",
+     "TENT CAMPS FLOODED", "WHO / wires", "REPORTED"),
 ]
 
 # Still-to-come rows as single lines, derived from STILL_ROWS.
