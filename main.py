@@ -980,7 +980,9 @@ def main():
     build(Page(img, draw, fonts))
     img = img.resize((PAGE, PAGE), Image.LANCZOS)
     os.makedirs(outdir, exist_ok=True)
-    img.save(os.path.join(outdir, "entry.png"), format="JPEG", quality=88)
+    out_path = os.path.join(outdir, "entry.png")
+    img.save(out_path, format="JPEG", quality=88)
+    os.chmod(out_path, 0o644)
 
 
 # ---------------------------------------------------------------------
